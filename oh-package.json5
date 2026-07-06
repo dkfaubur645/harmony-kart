@@ -1,0 +1,13 @@
+{
+  "modelVersion": "6.0.2",
+  "name": "harmony_kart",
+  "version": "1.0.0",
+  "description": "3D Kart racing game for HarmonyOS",
+  "main": "",
+  "author": "razor",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.24"
+  }
+}

@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+MIDlet-Data-Size: 10240
+MicroEdition-Configuration: CLDC-1.0
+MIDlet-Name: Jet Set Racing
+Created-By: CodeWarrior Java Linker
+MIDlet-Icon: /icon.png
+MIDlet-Info-URL: www.sooit.com
+MIDlet-Vendor: Numfum Ltd
+MIDlet-1: JSR, /icon.png, JSR
+MIDlet-Version: 1.1.1
+MicroEdition-Profile: MIDP-2.0
